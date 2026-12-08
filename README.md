@@ -11,7 +11,7 @@
 <h3 align="center">Telecommunication Engineer · 5G &amp; Wireless Networks · AI for Networks</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=M.Sc.+student+%40+Sorbonne+Universit%C3%A9+(WaveWiCom);Deep+RL+for+5G+HetNets+%26+Cell-Free+mMIMO;~77%25+less+5G+network+energy+%E2%80%94+IEEE+TMC+2025;Metasurfaces+%2B+inverse+design+%40+GeePs;Arch+%2F+NixOS+tinkerer+%26+open-source+dev" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00FF41&center=true&vCenter=true&width=640&lines=M.Sc.+student+%40+Sorbonne+Universit%C3%A9+(WaveWiCom);Deep+RL+for+5G+HetNets+%26+Cell-Free+mMIMO;~77%25+less+5G+network+energy+%E2%80%94+IEEE+TMC+2025;Metasurfaces+%2B+inverse+design+%40+GeePs;Arch+%2F+NixOS+tinkerer+%26+open-source+dev" alt="Typing SVG" />
 </p>
 
 <p align="center">
