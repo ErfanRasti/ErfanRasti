@@ -51,6 +51,46 @@ jobs:
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: Generate pin card (dotfiles)
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=dotfiles&theme=tokyonight&hide_border=false
+          path: profile/pin-dotfiles.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate pin card (arch-setup)
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=arch-setup&theme=tokyonight&hide_border=false
+          path: profile/pin-arch-setup.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate pin card (digital-signal-processing-lab)
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=digital-signal-processing-lab&theme=tokyonight&hide_border=false
+          path: profile/pin-dsp-lab.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate pin card (Computational_Intelligence_Project)
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Computational_Intelligence_Project&theme=tokyonight&hide_border=false
+          path: profile/pin-ci-project.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - name: Fetch trophy, activity graph and contributor cards
         env:
           USER_NAME: ${{ github.repository_owner }}
