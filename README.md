@@ -1,10 +1,17 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Erfan%20Rasti&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Telecommunication%20Engineer%20%C2%B7%205G%20%26%20Wireless%20Networks%20%C2%B7%20AI%20for%20Networks&descSize=17&descAlignY=58&animation=fadeIn" alt="Erfan Rasti" width="100%" />
-</p>
+<pre align="center">
+
+███████╗██████╗░███████╗░█████╗░███╗░░██╗  ██████╗░░█████╗░░██████╗████████╗██╗
+██╔════╝██╔══██╗██╔════╝██╔══██╗████╗░██║  ██╔══██╗██╔══██╗██╔════╝╚══██╔══╝██║
+█████╗░░██████╔╝█████╗░░███████║██╔██╗██║  ██████╔╝███████║╚█████╗░░░░██║░░░██║
+██╔══╝░░██╔══██╗██╔══╝░░██╔══██║██║╚████║  ██╔══██╗██╔══██║░╚═══██╗░░░██║░░░██║
+███████╗██║░░██║██║░░░░░██║░░██║██║░╚███║  ██║░░██║██║░░██║██████╔╝░░░██║░░░██║
+╚══════╝╚═╝░░╚═╝╚═╝░░░░░╚═╝░░╚═╝╚═╝░░╚══╝  ╚═╝░░╚═╝╚═╝░░╚═╝╚═════╝░░░░╚═╝░░░╚═╝
+</pre>
+
+<h3 align="center">Telecommunication Engineer · 5G &amp; Wireless Networks · AI for Networks</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=M.Sc.+student+%40+Sorbonne+Universit%C3%A9+(WaveWiCom);Deep+RL+for+5G+HetNets+%26+Cell-Free+mMIMO;~77%25+less+5G+network+energy+%E2%80%94+IEEE+TMC+2025;Metasurfaces+%2B+inverse+design+%40+GeePs;Arch+%2F+NixOS+tinkerer+%26+open-source+dev" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00FF41&center=true&vCenter=true&width=640&lines=M.Sc.+student+%40+Sorbonne+Universit%C3%A9+(WaveWiCom);Deep+RL+for+5G+HetNets+%26+Cell-Free+mMIMO;~77%25+less+5G+network+energy+%E2%80%94+IEEE+TMC+2025;Metasurfaces+%2B+inverse+design+%40+GeePs;Arch+%2F+NixOS+tinkerer+%26+open-source+dev" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -87,12 +94,16 @@ I'm a **telecommunication engineer** and **M.Sc. student at Sorbonne Université
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/ErfanRasti/dotfiles"><img src="./profile/pin-dotfiles.svg" alt="dotfiles" /></a>
-  <a href="https://github.com/ErfanRasti/arch-setup"><img src="./profile/pin-arch-setup.svg" alt="arch-setup" /></a>
-  <a href="https://github.com/ErfanRasti/digital-signal-processing-lab"><img src="./profile/pin-dsp-lab.svg" alt="digital-signal-processing-lab" /></a>
-  <a href="https://github.com/ErfanRasti/Computational_Intelligence_Project"><img src="./profile/pin-ci-project.svg" alt="Computational_Intelligence_Project" /></a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/ErfanRasti/dotfiles"><img src="./profile/pin-dotfiles.svg" width="100%" alt="dotfiles" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/ErfanRasti/arch-setup"><img src="./profile/pin-arch-setup.svg" width="100%" alt="arch-setup" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/ErfanRasti/digital-signal-processing-lab"><img src="./profile/pin-dsp-lab.svg" width="100%" alt="digital-signal-processing-lab" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/ErfanRasti/Computational_Intelligence_Project"><img src="./profile/pin-ci-project.svg" width="100%" alt="Computational_Intelligence_Project" /></a></td>
+  </tr>
+</table>
 
 - 🖥️ **[dotfiles](https://github.com/ErfanRasti/dotfiles):** Linux desktop configuration for Wayland compositors (Hyprland, Niri, MangoWM, Umbriel) with NixOS, 40+★
 - 📘 **[arch-setup](https://github.com/ErfanRasti/arch-setup):** 13-chapter Arch Linux guide (btrfs, LUKS, systemd-boot, Secure Boot, kernels, NixOS); basis of the *Arch Setup* book, 15+★
